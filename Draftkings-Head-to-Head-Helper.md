@@ -57,5 +57,5 @@ There are tr elements that identify the player if already locked.
 
 If not locked, the HTML looks like this
 
-    <tr class="top-bevel"><td colspan="5">&nbsp;</td></tr><tr class="odd" data-pn="qb"><td class="pos">QB</td><td colspan="4" class="grey">Player's Game Not Started</td></tr>
+    <tr class="odd" data-pn="qb"><td class="pos">QB</td><td colspan="4" class="grey">Player's Game Not Started</td></tr>
 
