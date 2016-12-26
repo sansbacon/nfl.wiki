@@ -2,7 +2,9 @@
 
 url: https://www.draftkings.com/mycontests
 
-javascript variable 'contests', key 'live', is list of contests
+javascript variable 'contests'
+
+has key 'live' that is a list of contests
 
 	{
 		"ContestId":35472423,"ContestName":"NFL $1 Head-to-Head  vs. SportsWiseGuy","BuyInAmount":1.0,"Sport":1,
@@ -26,3 +28,19 @@ javascript variable 'contests', key 'live', is list of contests
 		"UsernameOpp":"SportsWiseGuy","TeamName":"","PlayerPoints":102.8,"TimeRemaining":240,
 		"UserEntries":1,"TokensWon":1.8,"TicketWinnings":0.0,"PrizesWon":0,"AbandonedDirectChallenge":false
 	}
+
+You may be interested in the following keys from 'contest':
+
+	ContestId
+	ContestName
+	ContestStatus (want 3 for live)
+	DraftGroupId
+	IsDirectChallenge (seems like filter for HTH)
+	LineupId
+	ResultsRank
+	TimeRemaining
+	TimeRemainingOpp
+	TotalPointsOpp
+	UserContestId
+	UsernameOpp
+
