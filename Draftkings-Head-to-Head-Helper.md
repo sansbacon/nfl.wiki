@@ -48,12 +48,14 @@ You may be interested in the following keys from 'contest':
 
 url: https://www.draftkings.com/contest/gamecenter/{ContestId}?uc={UserContestId}
 
-Contest page has two <tbody class="players"> elements. The first one includes the tr elements for your team and the second one has the tr elements for your opponent's team.
+Contest page has two tbody class="players" elements. The first one includes the tr elements for your team and the second one has the tr elements for your opponent's team.
 
-There are <tr> elements that identify the player if already locked.
+There are tr elements that identify the player if already locked.
+
     <tr class="even" data-pid="543654" data-tsid="5471125" data-team="356" data-pn="rb" 
     data-sal="9400" data-  dgid="11900">
 
 If not locked, the HTML looks like this
+
     <tr class="top-bevel"><td colspan="5">&nbsp;</td></tr><tr class="odd" data-pn="qb"><td class="pos">QB</td><td colspan="4" class="grey">Player's Game Not Started</td></tr>
 
