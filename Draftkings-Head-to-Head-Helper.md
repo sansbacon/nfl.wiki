@@ -1,6 +1,7 @@
 ## My Contests page
 
 url: https://www.draftkings.com/mycontests
+
 javascript variable 'contests', key 'live', is list of contests
 
 	{
